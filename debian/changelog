@@ -1,3 +1,15 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * Security fixes:
+  * CVE-2026-24675: [channels,urbdrc] do not free MsConfig on failure
+  * CVE-2026-24681: [channels,urbdrc] cancel all usb transfers on channel close
+  * CVE-2026-25941: [channels,rdpgfx] check available stream length
+  * CVE-2026-26986: [client,x11] fix xf_rail_window_common cleanup
+  * CVE-2026-29776: [core,orders] improve input validation
+  * CVE-2026-33952: [core,gateway] Check rpcconn_common_hdr_t::auth_length is
+
+ -- deepin-ci-robot <packages@deepin.org>  Thu, 28 May 2026 23:28:12 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
