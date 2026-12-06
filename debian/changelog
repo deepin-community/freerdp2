@@ -51,6 +51,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     transfers on channel close   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/414f701464929c217f2509bcbd
     6d2c1f00f7ed73
+  * fix(cve): CVE-2026-55192 (high) - [codec,h264] ensure decoded frame
+    size matches expectations   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0cd45b70bb1fe6befd258ff64c
+    46461947e99adb,https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766
+    af375f4e41ac6a3f4397d708d249c
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
