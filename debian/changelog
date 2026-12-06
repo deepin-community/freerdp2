@@ -35,6 +35,27 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-121388 (high) - [channels,drdynvc] incrementally
+    allocate stream   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/843107ada4525c8174f8327fff
+    c5d137dfe824dc
+  * fix(cve): CVE-2026-91964 (high) - [core,nego] fix capacity checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/70d05577a3a161e1fa2666ab7d
+    adb01d14661e94
+  * fix(cve): CVE-2026-33984 (high) - [codec,clear] update
+    CLEAR_VBAR_ENTRY::size after alloc   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/dc7fdb165095139be779a40001
+    99bc1706b06ad5
+  * fix(cve): CVE-2026-24681 (high) - [channels,urbdrc] cancel all usb
+    transfers on channel close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/414f701464929c217f2509bcbd
+    6d2c1f00f7ed73
+  * fix(cve): CVE-2026-55192 (high) - [codec,h264] ensure decoded frame
+    size matches expectations   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0cd45b70bb1fe6befd258ff64c
+    46461947e99adb,https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766
+    af375f4e41ac6a3f4397d708d249c
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
