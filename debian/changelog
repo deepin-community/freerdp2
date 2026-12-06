@@ -35,6 +35,85 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-137077 (high) - [codec,h264] check reset
+    parameter bounds   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c9bdf192a9dcc1bdca065c784a
+    bb25775dcd4e09
+  * fix(cve): CVE-2026-111382 (high) - [codec,h264] overallocate decoder
+    buffers   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/8c026044514b599993abaae082
+    4be1a9188bfefc,https://github.com/FreeRDP/FreeRDP/commit/b057a10db68
+    68136f051b69d5ae028acb5fcda76,https://github.com/FreeRDP/FreeRDP/com
+    mit/be4a8fb6b9292f1e556e84a42461e822b80f4917,https://github.com/Free
+    RDP/FreeRDP/commit/2fbcc2983bf25e2d08fdddb5df33b8320ed7d22a
+  * fix(cve): CVE-2026-24679 (high) - [channels,urbdrc] ensure
+    InterfaceNumber is within range   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b2345d0142bc741cb35894db06
+    dddca2e4c19439
+  * fix(cve): CVE-2026-63652 (high) - [channels,rdpsnd] fix free of
+    RdpsndServerContext::client_formats   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/caf653c0ba1c75ec8f298d1baa
+    59770102a5d14c
+  * fix(cve): CVE-2026-24675 (high) - [channels,urbdrc] do not free
+    MsConfig on failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d676518809c319eec15911c705
+    c13536036af2ae
+  * fix(cve): CVE-2026-23533 (high) - [codec,clear] fix
+    clear_resize_buffer checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/25102b432fb37916a1a553d7ef
+    8fd940c6e52c3f,https://github.com/FreeRDP/FreeRDP/commit/c4391827d7f
+    acfc874ca7f61a92afb82232a5748,https://github.com/FreeRDP/FreeRDP/com
+    mit/f8688b57f6cfad9a0b05475a6afbde355ffab720
+  * fix(cve): CVE-2026-23884 (high) - [cache,offscreen] invalidate
+    bitmap before free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52106a26726a2aba77aa6d8601
+    4d2eb3507f0783
+  * fix(cve): CVE-2026-40033 (high) - [gdi,gfx] fix bounds checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f951d8677ce6d34d9778b951f7
+    3b3072b01853cb
+  * fix(cve): CVE-2026-121404 (high) - [core,server] discard 0 length
+    channel PDU   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9983986c2bc1c312f915bf85c1
+    08c084fce92301
+  * fix(cve): CVE-2026-24491 (high) - [channels,drdynvc] reset
+    channel_callback before close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e02e052f6692550e539d10f99d
+    e9c35a23492db2
+  * fix(cve): CVE-2026-110834 (high) - [channels,serial] check for open
+    device   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b9cc0377514e27c48099701509
+    5104e952425005
+  * fix(cve): CVE-2026-110830 (high) - [channels,serial] abort create
+    request if already open   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/4f7d3fe139763dc344423a2579
+    92262725f7af3f
+  * fix(cve): CVE-2026-33985 (high) - [codec,clear] Update
+    CLEAR_GLYPH_ENTRY::count after alloc   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/c49d1ad43b8c7b32794d0250f2
+    623c2dccd7ef25
+  * fix(cve): CVE-2026-24684 (high) - [channels,rdpsnd] terminate thread
+    before free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/622bb7b4402491ca003f47472d
+    0e478132673696,https://github.com/FreeRDP/FreeRDP/commit/afa6851dc80
+    835d3101e40fcef51b6c5c0f43ea5
+  * fix(cve): CVE-2026-145068 (high) - [codec,rfx] tighten input
+    rectangle checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fea1c1e9daa025fa2bbadb2fab
+    398899b897a9d6,https://github.com/FreeRDP/FreeRDP/commit/1aa9f85703b
+    f585190588f77131b18578d805141
+  * fix(cve): CVE-2026-109942 (high) - [core,gateway] fix missing NULL
+    check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2a67d1399a467bbf45e4df0448
+    cb36aa417904fb
+  * fix(cve): CVE-2026-55193 (high) - [core,gateway] rpc header max
+    fragment size checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
+    8f806e73bb50e8
+  * fix(cve): CVE-2026-91959 (high) - [core,gateway] rts_read_result:
+    check remaining length for result and reason   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/75a215ac391eab9cf7d0cf212f
+    47f2cfd1169b37
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
