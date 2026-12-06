@@ -39,6 +39,13 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     parameter bounds   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/c9bdf192a9dcc1bdca065c784a
     bb25775dcd4e09
+  * fix(cve): CVE-2026-111382 (high) - [codec,h264] overallocate decoder
+    buffers   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/8c026044514b599993abaae082
+    4be1a9188bfefc,https://github.com/FreeRDP/FreeRDP/commit/b057a10db68
+    68136f051b69d5ae028acb5fcda76,https://github.com/FreeRDP/FreeRDP/com
+    mit/be4a8fb6b9292f1e556e84a42461e822b80f4917,https://github.com/Free
+    RDP/FreeRDP/commit/2fbcc2983bf25e2d08fdddb5df33b8320ed7d22a
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
