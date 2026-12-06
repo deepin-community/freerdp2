@@ -110,6 +110,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     fragment size checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a863ef1cf1cdabf9019280e565
     8f806e73bb50e8
+  * fix(cve): CVE-2026-91959 (high) - [core,gateway] rts_read_result:
+    check remaining length for result and reason   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/75a215ac391eab9cf7d0cf212f
+    47f2cfd1169b37
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
