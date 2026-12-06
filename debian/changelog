@@ -97,6 +97,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/622bb7b4402491ca003f47472d
     0e478132673696,https://github.com/FreeRDP/FreeRDP/commit/afa6851dc80
     835d3101e40fcef51b6c5c0f43ea5
+  * fix(cve): CVE-2026-145068 (high) - [codec,rfx] tighten input
+    rectangle checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fea1c1e9daa025fa2bbadb2fab
+    398899b897a9d6,https://github.com/FreeRDP/FreeRDP/commit/1aa9f85703b
+    f585190588f77131b18578d805141
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
