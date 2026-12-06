@@ -102,6 +102,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     https://github.com/FreeRDP/FreeRDP/commit/fea1c1e9daa025fa2bbadb2fab
     398899b897a9d6,https://github.com/FreeRDP/FreeRDP/commit/1aa9f85703b
     f585190588f77131b18578d805141
+  * fix(cve): CVE-2026-109942 (high) - [core,gateway] fix missing NULL
+    check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/2a67d1399a467bbf45e4df0448
+    cb36aa417904fb
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
