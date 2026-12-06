@@ -80,6 +80,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     channel_callback before close   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/e02e052f6692550e539d10f99d
     e9c35a23492db2
+  * fix(cve): CVE-2026-110834 (high) - [channels,serial] check for open
+    device   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b9cc0377514e27c48099701509
+    5104e952425005
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
