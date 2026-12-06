@@ -54,6 +54,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     RdpsndServerContext::client_formats   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/caf653c0ba1c75ec8f298d1baa
     59770102a5d14c
+  * fix(cve): CVE-2026-24675 (high) - [channels,urbdrc] do not free
+    MsConfig on failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d676518809c319eec15911c705
+    c13536036af2ae
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
