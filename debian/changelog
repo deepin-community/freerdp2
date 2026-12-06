@@ -13,6 +13,10 @@ freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
     capacity   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/3505197c2986c0a699ed4b4762
     6cfaeab4ebadd3
+  * fix(cve): CVE-2026-68580 (high) - [channels,audin] limit
+    FramesPerPacket   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3bf07d4470bbe42faf4ef8197c
+    8fe1b6b759b00f
 
  -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 18:10:23 +0800
 
