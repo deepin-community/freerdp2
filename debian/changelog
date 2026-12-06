@@ -1,3 +1,12 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-121964 (high) - [core,gateway] ensure remaining
+    capacity   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3505197c2986c0a699ed4b4762
+    6cfaeab4ebadd3
+
+ -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 19:23:20 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
