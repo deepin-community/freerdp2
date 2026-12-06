@@ -64,6 +64,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     8fd940c6e52c3f,https://github.com/FreeRDP/FreeRDP/commit/c4391827d7f
     acfc874ca7f61a92afb82232a5748,https://github.com/FreeRDP/FreeRDP/com
     mit/f8688b57f6cfad9a0b05475a6afbde355ffab720
+  * fix(cve): CVE-2026-23884 (high) - [cache,offscreen] invalidate
+    bitmap before free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52106a26726a2aba77aa6d8601
+    4d2eb3507f0783
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
