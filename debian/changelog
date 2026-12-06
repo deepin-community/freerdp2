@@ -1,3 +1,25 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-110829 (high) - [channels] properly handle
+    CHANNEL_FLAG_LAST   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cc3e884ee871e2e6fb68aa318f
+    0b9f0659e62cc0
+  * fix(cve): CVE-2026-27951 (high) - [winpr,stream] backport parts of
+    #12319 and follow ups   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a4a495a946087d316f814039da
+    67821766dbc4f4,https://github.com/FreeRDP/FreeRDP/commit/d552b266d5b
+    b3afd3e514ef0b16650877f24ac7f
+  * fix(cve): CVE-2026-121964 (high) - [core,gateway] ensure remaining
+    capacity   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3505197c2986c0a699ed4b4762
+    6cfaeab4ebadd3
+  * fix(cve): CVE-2026-68580 (high) - [channels,audin] limit
+    FramesPerPacket   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3bf07d4470bbe42faf4ef8197c
+    8fe1b6b759b00f
+
+ -- deepin-ci-robot <packages@deepin.org>  Sun, 06 Dec 2026 18:10:23 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
