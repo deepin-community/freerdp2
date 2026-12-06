@@ -39,6 +39,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     allocate stream   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/843107ada4525c8174f8327fff
     c5d137dfe824dc
+  * fix(cve): CVE-2026-91964 (high) - [core,nego] fix capacity checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/70d05577a3a161e1fa2666ab7d
+    adb01d14661e94
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
