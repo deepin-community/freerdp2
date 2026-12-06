@@ -46,6 +46,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     68136f051b69d5ae028acb5fcda76,https://github.com/FreeRDP/FreeRDP/com
     mit/be4a8fb6b9292f1e556e84a42461e822b80f4917,https://github.com/Free
     RDP/FreeRDP/commit/2fbcc2983bf25e2d08fdddb5df33b8320ed7d22a
+  * fix(cve): CVE-2026-24679 (high) - [channels,urbdrc] ensure
+    InterfaceNumber is within range   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b2345d0142bc741cb35894db06
+    dddca2e4c19439
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
