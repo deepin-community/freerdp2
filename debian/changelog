@@ -39,6 +39,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     index is within bounds   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/31622392c53e051bae7f1a7caa
     8abaf2a73c652a
+  * fix(cve): CVE-2026-111880 (high) - [winpr,sspi] fix
+    ntlm_computeMicValue input validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/52ffa3ca8cbdabaef6d1224de7
+    7dd18b604fd1f3
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
