@@ -92,6 +92,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     CLEAR_GLYPH_ENTRY::count after alloc   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/c49d1ad43b8c7b32794d0250f2
     623c2dccd7ef25
+  * fix(cve): CVE-2026-24684 (high) - [channels,rdpsnd] terminate thread
+    before free   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/622bb7b4402491ca003f47472d
+    0e478132673696,https://github.com/FreeRDP/FreeRDP/commit/afa6851dc80
+    835d3101e40fcef51b6c5c0f43ea5
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
