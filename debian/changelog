@@ -47,6 +47,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     CLEAR_VBAR_ENTRY::size after alloc   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/dc7fdb165095139be779a40001
     99bc1706b06ad5
+  * fix(cve): CVE-2026-24681 (high) - [channels,urbdrc] cancel all usb
+    transfers on channel close   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/414f701464929c217f2509bcbd
+    6d2c1f00f7ed73
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
