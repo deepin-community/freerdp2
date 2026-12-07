@@ -39,6 +39,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     func_get_ep_desc for validity   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/5372255a1dd2184b5ffebb934f
     ab974cea328dda
+  * fix(cve): CVE-2026-26955 (high) - [codec,clear] fix destination
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/4e8d48e7f0521c037cf347db91
+    1f93ee1d56b62f,https://github.com/FreeRDP/FreeRDP/commit/7d8fdce2d0e
+    f337cb86cb37fc0c436c905e04d77
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
