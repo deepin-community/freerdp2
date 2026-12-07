@@ -51,6 +51,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     rdg_process_control_packet   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/71fcd7a75351eaf229a271b57e
     5829bcb13dcb8f.patch
+  * fix(cve): CVE-2026-91947 (high) - [core,server] lock dynamic channel
+    list while parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a41558a3da0d59da3787e792c0
+    28e8953324e71a
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
