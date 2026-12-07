@@ -47,6 +47,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     response for closed channels.   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/185730d5d655ad4b1a90cb672b
     2cc07d05c981b7
+  * fix(cve): CVE-2026-55191 (high) - [codec,h264] fix buffer bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/97f40b9e766af375f4e41ac6a3
+    f4397d708d249c
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
