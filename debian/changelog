@@ -47,6 +47,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     PolygonCB async updates   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d0bf57c721b28c50d698cd5ffe
     bea46fe86f6507
+  * fix(cve): CVE-2026-121400 (high) - [core,gateway] wait for read in
+    rdg_process_control_packet   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/71fcd7a75351eaf229a271b57e
+    5829bcb13dcb8f.patch
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
