@@ -39,6 +39,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     case of invalid pointer   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/0421b53fcb4a80c95f51342e4a
     2c40c68a4101d3
+  * fix(cve): CVE-2026-26965 (high) - [codec,planar] fix missing
+    destination bounds checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a0be5cb87d760bb1c803ad1bb8
+    35aa1e73e62abc
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
