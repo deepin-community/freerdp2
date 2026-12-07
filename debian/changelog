@@ -59,6 +59,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     clear_decomress glyphData   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/243ecf804bb122e8e643a5c142
     ad5a49d7aa19ee
+  * fix(cve): CVE-2026-91946 (high) - [winpr,utils] initialize wStream
+    buffer with zero   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/483c9388119f06bac420d92053
+    cff9ef94e83bea
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
