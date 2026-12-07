@@ -48,6 +48,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     reading less memory exhausting   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/fd769f89f7ad6f3d91e748bd5c
     e1818440d9d611
+  * fix(cve): CVE-2026-121402 (high) - [channels,rdpgfx] discard empty
+    dimentsions   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/5a8edb78bb5d7616f4f5fe1d34
+    8bd260842a7163
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
