@@ -43,6 +43,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     destination bounds checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a0be5cb87d760bb1c803ad1bb8
     35aa1e73e62abc
+  * fix(cve): CVE-2026-121963 (high) - [channels,rdpsnd] ignore PDU
+    response for closed channels.   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/185730d5d655ad4b1a90cb672b
+    2cc07d05c981b7
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
