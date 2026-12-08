@@ -35,6 +35,51 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-44421 (high) - [gdi,gfx] fix bounds checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f951d8677ce6d34d9778b951f7
+    3b3072b01853cb
+  * fix(cve): CVE-2026-23534 (high) - [codec,clear] fix off by one
+    length check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f8688b57f6cfad9a0b05475a6a
+    fbde355ffab720
+  * fix(cve): CVE-2026-67301 (high) - [core,message] fix PolygonSC and
+    PolygonCB async updates   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0bf57c721b28c50d698cd5ffe
+    bea46fe86f6507
+  * fix(cve): CVE-2026-121400 (high) - [core,gateway] wait for read in
+    rdg_process_control_packet   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/71fcd7a75351eaf229a271b57e
+    5829bcb13dcb8f.patch
+  * fix(cve): CVE-2026-91947 (high) - [core,server] lock dynamic channel
+    list while parsing   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a41558a3da0d59da3787e792c0
+    28e8953324e71a
+  * fix(cve): CVE-2026-23531 (high) - [codec,clear] check
+    clear_decomress glyphData   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/243ecf804bb122e8e643a5c142
+    ad5a49d7aa19ee
+  * fix(cve): CVE-2026-91946 (high) - [winpr,utils] initialize wStream
+    buffer with zero   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/483c9388119f06bac420d92053
+    cff9ef94e83bea
+  * fix(cve): CVE-2026-31883 (medium) - [codec,dsp] fix array bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/16df2300e1e3f5a51f68fb1626
+    429e58b531b7c8
+  * fix(cve): CVE-2026-121405 (medium) - [channels,serial] cap output
+    buffer on failure   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d9c02d3428dccc504c4f110e66
+    5b656b25e47a43
+  * fix(cve): CVE-2026-57157 (medium) - [channels,rdpecam] bound channel
+    name read in device removed pdu   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/129447012c2e8906eb5819bfb1
+    718f00f245307b,https://github.com/FreeRDP/FreeRDP/commit/0e601885343
+    9dfe7d610c96ae3603ac1451ad4c4
+  * fix(cve): CVE-2026-22854 (medium) - [channels,drive] fix constant
+    type   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3da319570c8a6be0a79b3306f1
+    ed354c4a943259
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
