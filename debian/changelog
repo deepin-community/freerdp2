@@ -53,6 +53,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     abort early   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a7e797626fcb7f1d556ce63feb
     b84f9f4a822731
+  * fix(cve): CVE-2026-63117 (medium) - [channels,rdpsnd] tighten server
+    side format checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b78fc0b138fe8f08a8b102e193
+    ffb32986f4449a
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
