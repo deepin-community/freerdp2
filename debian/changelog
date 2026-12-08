@@ -35,6 +35,35 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-25942 (medium) - [client,x11] stringfiy functions
+    for RAILS   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9362a0bf8dda04eedbca07d5df
+    aec1044e67cc6b
+  * fix(cve): CVE-2026-22852 (medium) - [channels,audin] free up old
+    audio formats   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cd1ffa112cfbe1b40a9fd57e29
+    9a8ea12e23df0d
+  * fix(cve): CVE-2026-22859 (medium) - [channels,urbdrc] check
+    interface indices before use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7b7e6de8fe427a2f01d3310567
+    74aec69710590b
+  * fix(cve): CVE-2026-25997 (medium) - [client,X11] fix clipboard
+    update   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/58409406afe7c2a8a71ed2dc8e
+    22075be4f41c0c
+  * fix(cve): CVE-2026-33977 (medium) - [codec,dsp] fix IMA ADPCM sample
+    clamping   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9be3f03d94a50892fd58a9f7de
+    e72b2313c69b47,https://github.com/FreeRDP/FreeRDP/commit/45ace279494
+    e8dfdfe0f94ac885d807a4288cda7
+  * fix(cve): CVE-2026-109948 (medium) - [utils,scard] use calloc for
+    transmit buffers   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fc1c8fee7f1d7d4fabd28a3b63
+    6ab6a464a24eca
+  * fix(cve): CVE-2026-25959 (medium) - [client,x11] lock cache when
+    providing data (CVE-2026-25959)   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/62826906f848cc72cee07443e0
+    f7f3f6b26c6c80
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
