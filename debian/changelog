@@ -8,6 +8,10 @@ freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
     Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/1994e9844212a6dfe0ff12309f
     ef520e888986b5
+  * fix(cve): CVE-2026-137454 (medium) - [utils,smartcard] ensure even
+    bytes for WCHAR strings   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/24378b499578817274f6bfde70
+    4620be52a4c0f5
 
  -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 19:37:41 +0800
 
