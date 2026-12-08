@@ -1,3 +1,12 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-31884 (medium) - [codec,dsp] add format checks
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/03b48b3601d867afccac1cdc60
+    81de7a275edce7
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 16:26:27 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
