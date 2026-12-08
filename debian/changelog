@@ -43,6 +43,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     audio formats   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/cd1ffa112cfbe1b40a9fd57e29
     9a8ea12e23df0d
+  * fix(cve): CVE-2026-22859 (medium) - [channels,urbdrc] check
+    interface indices before use   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/7b7e6de8fe427a2f01d3310567
+    74aec69710590b
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
