@@ -39,6 +39,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     rpcconn_common_hdr_t::auth_length is valid   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/062d6e1cd743a8b198e3ce7bda
     cec77ff8a568ea
+  * fix(cve): CVE-2026-145027 (medium) - [channels,rdp2tcp] use tear
+    down event   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b0a0e2af328bf5268a6710287f
+    606b2b53a2eb20
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
