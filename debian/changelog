@@ -51,6 +51,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     update   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/58409406afe7c2a8a71ed2dc8e
     22075be4f41c0c
+  * fix(cve): CVE-2026-33977 (medium) - [codec,dsp] fix IMA ADPCM sample
+    clamping   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/9be3f03d94a50892fd58a9f7de
+    e72b2313c69b47,https://github.com/FreeRDP/FreeRDP/commit/45ace279494
+    e8dfdfe0f94ac885d807a4288cda7
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
