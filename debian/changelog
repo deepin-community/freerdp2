@@ -71,6 +71,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     buffer on failure   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/d9c02d3428dccc504c4f110e66
     5b656b25e47a43
+  * fix(cve): CVE-2026-57157 (medium) - [channels,rdpecam] bound channel
+    name read in device removed pdu   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/129447012c2e8906eb5819bfb1
+    718f00f245307b,https://github.com/FreeRDP/FreeRDP/commit/0e601885343
+    9dfe7d610c96ae3603ac1451ad4c4
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
