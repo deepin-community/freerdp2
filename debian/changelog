@@ -45,6 +45,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     progressive_rfx_quant_sub on invalid values   Upstream:
     https://github.com/ctrliq/advisories/commit/e3aeaacccb81b5ac7ec25457
     6d3a60f2ace139b9
+  * fix(cve): CVE-2026-22855 (medium) - [utils,smartcard] add length
+    validity checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/57c5647d98c2a026de8b681159
+    cb188ca0439ef8
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
