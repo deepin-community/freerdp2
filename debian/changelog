@@ -41,6 +41,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     4c1ea0e67ff60c,https://github.com/FreeRDP/FreeRDP/commit/9f0eb3b7d43
     069a1e973464bcb43d1ef965ae65e,https://github.com/FreeRDP/FreeRDP/com
     mit/243ecf804bb122e8e643a5c142ad5a49d7aa19ee
+  * fix(cve): CVE-2026-33983 (medium) - [codec,progressive] Fail
+    progressive_rfx_quant_sub on invalid values   Upstream:
+    https://github.com/ctrliq/advisories/commit/e3aeaacccb81b5ac7ec25457
+    6d3a60f2ace139b9
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
