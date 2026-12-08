@@ -1,3 +1,12 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-26271 (medium) - [codec,color] fix input length
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/f5e20403d6e325e11b68129803
+    f967fb5aeec1cb.patch
+
+ -- deepin-ci-robot <packages@deepin.org>  Tue, 08 Dec 2026 14:52:05 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
