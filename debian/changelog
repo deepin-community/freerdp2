@@ -81,6 +81,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     check to avoid oob read   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/cd27c8faca0eeb0d4309cc5837
     dfdf3c42eba4e7
+  * fix(cve): CVE-2026-134763 (low) - [winpr,utils] fix
+    LinkedList::current reset   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/247c0379a17f9a8a2e742c9295
+    17397dd1989dbf
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
