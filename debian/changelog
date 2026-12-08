@@ -89,6 +89,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     duplicate cleanup   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/6987e5ea81adc245b385a070c8
     155bc3d5178665
+  * fix(cve): CVE-2026-29776 (low) - [core,orders] improve input
+    validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a9e0abf2eac8c2e370fa155bf1
+    abb9d044c0ca8a
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
