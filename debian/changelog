@@ -57,6 +57,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     side format checks   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/b78fc0b138fe8f08a8b102e193
     ffb32986f4449a
+  * fix(cve): CVE-2026-25941 (medium) - [channels,rdpgfx] check
+    available stream length   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fadece9061d6310a9a07924eb2
+    6b407b21920d10.patch
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
