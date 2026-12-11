@@ -35,6 +35,10 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-121399 (medium) - [core,gateway] read data in
+    blocks, reserve as required   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b267c02b978c4c280c08f9ddf8
+    ae2ba2b60bec4b
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
