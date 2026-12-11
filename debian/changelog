@@ -93,6 +93,11 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
     validation   Upstream:
     https://github.com/FreeRDP/FreeRDP/commit/a9e0abf2eac8c2e370fa155bf1
     abb9d044c0ca8a
+  * fix(cve): CVE-2026-109244 (medium) - [winpr,tools] set umask in
+    makecert, use random export password in makecert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/456a17e0657d981cc78948515c
+    b26b50ed80676f,https://github.com/FreeRDP/FreeRDP/commit/3a05fa72473
+    0326a82d7d84fa7075616c350aa18
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
