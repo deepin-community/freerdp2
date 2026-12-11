@@ -35,6 +35,73 @@ freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
   * debian/watch:
     + Rework file. Find all released versions of freerdp2. (Closes: #1053317).
       Thanks to Tobias Frost for sending a patch.
+  * fix(cve): CVE-2026-23732 (medium) - [codec,color] add
+    freerdp_glyph_convert_ex   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/3bc1eeb4f63ceec9a696af194e
+    4c1ea0e67ff60c,https://github.com/FreeRDP/FreeRDP/commit/9f0eb3b7d43
+    069a1e973464bcb43d1ef965ae65e,https://github.com/FreeRDP/FreeRDP/com
+    mit/243ecf804bb122e8e643a5c142ad5a49d7aa19ee
+  * fix(cve): CVE-2026-33983 (medium) - [codec,progressive] Fail
+    progressive_rfx_quant_sub on invalid values   Upstream:
+    https://github.com/ctrliq/advisories/commit/e3aeaacccb81b5ac7ec25457
+    6d3a60f2ace139b9
+  * fix(cve): CVE-2026-22855 (medium) - [utils,smartcard] add length
+    validity checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/57c5647d98c2a026de8b681159
+    cb188ca0439ef8
+  * fix(cve): CVE-2026-57158 (medium) - [codec,planar] fix range check,
+    abort early   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a7e797626fcb7f1d556ce63feb
+    b84f9f4a822731
+  * fix(cve): CVE-2026-63117 (medium) - [channels,rdpsnd] tighten server
+    side format checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/b78fc0b138fe8f08a8b102e193
+    ffb32986f4449a
+  * fix(cve): CVE-2026-25941 (medium) - [channels,rdpgfx] check
+    available stream length   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/fadece9061d6310a9a07924eb2
+    6b407b21920d10.patch
+  * fix(cve): CVE-2026-55648 (medium) - [codec,color] fix source bounds
+    checks   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/e4ae473da2926724d9b6329778
+    797a3bdea79eb3
+  * fix(cve): CVE-2026-29775 (medium) - [cache,bitmap] overallocate
+    bitmap cache   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/ffad58fd2b329efd81a3239e9d
+    7e3c927b8e503f
+  * fix(cve): CVE-2026-85090 (medium) - [primitives,yuv444] limit data
+    read to actual height   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/d0a481cb74ab57bca24791fe11
+    b89464a332d3f1
+  * fix(cve): CVE-2026-110832 (unknown) - [core,server] incrementally
+    allocate buffer when data is received   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/4d4043acc60471f1bc0109f11e
+    1d3239b91d958a
+  * fix(cve): CVE-2026-31897 (low) - [codec,planar] add early length
+    check to avoid oob read   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/cd27c8faca0eeb0d4309cc5837
+    dfdf3c42eba4e7
+  * fix(cve): CVE-2026-134763 (low) - [winpr,utils] fix
+    LinkedList::current reset   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/247c0379a17f9a8a2e742c9295
+    17397dd1989dbf
+  * fix(cve): CVE-2026-91957 (low) - [channels,smartcard] prevent
+    duplicate cleanup   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/6987e5ea81adc245b385a070c8
+    155bc3d5178665
+  * fix(cve): CVE-2026-29776 (low) - [core,orders] improve input
+    validation   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/a9e0abf2eac8c2e370fa155bf1
+    abb9d044c0ca8a
+  * fix(cve): CVE-2026-109244 (medium) - [winpr,tools] set umask in
+    makecert, use random export password in makecert   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/456a17e0657d981cc78948515c
+    b26b50ed80676f,https://github.com/FreeRDP/FreeRDP/commit/3a05fa72473
+    0326a82d7d84fa7075616c350aa18
+  * fix(cve): CVE-2026-23948 (medium) - [core,info] fix missing NULL
+    check   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/978e9dc6dab5464dbff687af4a
+    19d9329eeab400
 
  -- Mike Gabriel <sunweaver@debian.org>  Sun, 01 Oct 2023 23:21:15 +0200
 
