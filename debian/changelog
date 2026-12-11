@@ -1,3 +1,22 @@
+freerdp2 (2.11.2+dfsg1-1deepin1) unstable; urgency=medium
+
+  * fix(cve): CVE-2026-121391 (medium) - [channels,parallel] abort
+    duplicate create request   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/940c90e991cd8f2ebd8b570bee
+    82b7067787487a
+  * fix(cve): CVE-2026-31806 (critical) - [codec,nsc] limit copy area in
+    nsc_process_message; bounds checks and doxygen   Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/83d9aedea278a74af3e490ff5e
+    eb889c016dbb2b,https://github.com/FreeRDP/FreeRDP/commit/f4d74c33fd5
+    8e9e9e4e52d75b0d1255af8fa4b53
+  * fix(cve): CVE-2026-91946 (high) - [utils,stream] prefer
+    Stream_SafeZero when used on streams used for sending data.
+    Upstream:
+    https://github.com/FreeRDP/FreeRDP/commit/0c97d82b7d102a66a2ffb07151
+    c75014e347a7ba
+
+ -- deepin-ci-robot <packages@deepin.org>  Fri, 11 Dec 2026 14:44:19 +0800
+
 freerdp2 (2.11.2+dfsg1-1) unstable; urgency=medium
 
   * New upstream release. (Closes: #1051638).
